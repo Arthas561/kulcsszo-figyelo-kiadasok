@@ -3,7 +3,7 @@
 Windowsos program, amely megadott kulcsszavakra keres nyilvános hírforrásokban, és folyamatosan frissül.
 A cikkek a programon belül olvashatók. Titkosított adattárolás, belépés, több felhasználó.
 
-**[Letöltés: 3.4.1](https://github.com/Arthas561/kulcsszo-figyelo-kiadasok/raw/main/3.4.1/HUNINT-3.4.1.zip)**: csomagold ki a zip fájlt, és indítsd el a `HUNINT.exe` fájlt.
+**[Letöltés: 3.5.0](https://github.com/Arthas561/kulcsszo-figyelo-kiadasok/raw/main/3.5.0/HUNINT-3.5.0.zip)**: csomagold ki a zip fájlt, és indítsd el a `HUNINT.exe` fájlt.
 
 A telepített program magától frissül innen. Csak a kiadó digitális aláírásával ellátott változatot fogadja el.
 Az exe nincs Microsoft-tanúsítvánnyal aláírva, ezért a Windows az első indításkor figyelmeztethet.
