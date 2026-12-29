@@ -1,4 +1,4 @@
-A Kulcsszófigyelő az alábbi nyílt forráskódú összetevőket tartalmazza. A Python és könyvtárainak licencei a kicsomagolt runtime mappában is megtalálhatók.
+A HUNINT az alábbi nyílt forráskódú összetevőket tartalmazza. A Python és könyvtárainak licencei a kicsomagolt runtime mappában is megtalálhatók.
 
 
 ==== Dear ImGui ====
