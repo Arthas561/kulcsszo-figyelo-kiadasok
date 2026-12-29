@@ -1218,3 +1218,9 @@ fasttext-predict és fastText (MIT License), Copyright (c) 2016-present, Faceboo
 A lid.176.ftz nyelvfelismerő modell a fastText projekt munkája, licence: Creative Commons Attribution-ShareAlike 3.0
 (https://creativecommons.org/licenses/by-sa/3.0/). Forrás: https://fasttext.cc/docs/en/language-identification.html
 A modell változatlan formában része a programnak.
+
+
+==== Térkép ====
+Országhatárok: Natural Earth (https://www.naturalearthdata.com), közkincs. A Krím a nemzetközileg elismert határok szerint szerepel.
+A hírszerző szervezetek összeállításához használt források: Wikipédia (List of intelligence agencies és országos szócikkek, CC BY-SA 4.0),
+MISP Galaxy, Intelligence Agencies (CC0), Glasgow-i Egyetem, List of African Intelligence Agencies, valamint 2026-os sajtóhírek.
