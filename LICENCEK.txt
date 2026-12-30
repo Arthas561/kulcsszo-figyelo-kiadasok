@@ -1231,3 +1231,11 @@ MISP Galaxy, Intelligence Agencies (CC0), Glasgow-i Egyetem, List of African Int
 EOxCloudless (https://cloudless.eox.at) by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2025).
 Licence: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (https://creativecommons.org/licenses/by-nc-sa/4.0/).
 A képeket a program használat közben tölti le, a csomag nem tartalmazza őket. Kereskedelmi felhasználáshoz az EOX engedélye kell.
+
+
+==== WhatsMyName ====
+A névkereső oldallistája (backend/model/oldalak.json) a WhatsMyName projekt adataiból készült,
+válogatva, kiegészítve és átalakítva. Az átalakított lista is ezen a licencen használható.
+Copyright (C) 2015-2026 Micah Hoffman and contributors
+https://github.com/WebBreacher/WhatsMyName
+Creative Commons Attribution-ShareAlike 4.0 International: https://creativecommons.org/licenses/by-sa/4.0/
