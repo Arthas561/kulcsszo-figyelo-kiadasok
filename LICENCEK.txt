@@ -4831,3 +4831,9 @@ A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYR
 HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF
 CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE
 OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+
+certifi (a Mozilla gyökértanúsítvány-listája), Copyright Kenneth Reitz és közreműködők
+--------------------------------------------------------------------------------
+Ez a csomag a Mozilla Public License 2.0 feltételei szerint használható. A licenc szövege: https://mozilla.org/MPL/2.0/
+A forrása változtatás nélkül: https://pypi.org/project/certifi/
