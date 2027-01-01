@@ -4760,3 +4760,74 @@ készültek, a ragozási táblázatok átalakítva. Az átalakított szótárra 
 
 A program az első használatkor tölti le a Mozilla (Firefox Translations) fordítómodelljeit, a csomagban nincsenek benne:
 https://github.com/mozilla/translations. Licenc: Mozilla Public License 2.0 (https://www.mozilla.org/MPL/2.0/).
+
+
+===== Névfelismerő modellek (spaCy) =====
+
+A program az első használatkor tölti le az Explosion névfelismerő modelljeit, a csomagban nincsenek benne:
+https://github.com/explosion/spacy-models. Licencük: angol, orosz, ukrán, német és többnyelvű: MIT; lengyel: GNU GPL 3.0;
+francia: LGPL-LR. A futtatásukat a program saját, a spaCy és a Thinc (MIT, Copyright (C) ExplosionAI GmbH) leírása alapján
+készült megvalósítása végzi.
+
+
+===== Magyar névfelismerő és névlista (NYTK-NerKor) =====
+
+A magyar modell (backend/adat/nevek-hu.zip) és az ismert nevek listája (backend/adat/nevek.txt) a NYTK-NerKor korpuszból
+készült: https://github.com/nytud/NYTK-NerKor, Simon Eszter, Vadász Noémi, Nyelvtudományi Kutatóközpont. Licenc: Creative Commons
+Attribution-ShareAlike 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). A modellre és a listára ugyanez a licenc vonatkozik.
+
+
+===== Országnevek (Unicode CLDR) =====
+
+A többnyelvű névlista (backend/adat/tobbnyelvu.txt) országnevei a Unicode CLDR adataiból vannak.
+Copyright © 1991-2026 Unicode, Inc. Licenc: Unicode License v3, https://www.unicode.org/license.txt
+
+
+===== pymorphy3 2.0.6 =====
+
+MIT License
+
+Copyright (c) 2022
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Az első használatkor letöltött orosz és ukrán szótár (pymorphy3-dicts-ru, pymorphy3-dicts-uk) az OpenCorpora
+(http://opencorpora.org, CC BY-SA 3.0) és a LanguageTool ukrán szótárának adataiból készült.
+
+
+===== DAWG2-Python 0.9.0 =====
+
+Copyright (c) Mikhail Korobov, 2012
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is furnished
+to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR
+A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT
+HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF
+CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE
+OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
