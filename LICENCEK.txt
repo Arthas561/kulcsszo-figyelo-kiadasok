@@ -4740,3 +4740,23 @@ freely, subject to the following restrictions:
    misrepresented as being the original software.
 
 3. This notice may not be removed or altered from any source distribution.
+
+
+===== SentencePiece 0.2.3 =====
+
+Copyright 2018 Google Inc.
+Licensed under the Apache License, Version 2.0: https://www.apache.org/licenses/LICENSE-2.0
+
+
+===== Orosz szótár (OpenRussian) =====
+
+Az orosz szótár (backend/adat/ru.db) az OpenRussian.org adataiból készült: https://en.openrussian.org,
+https://github.com/Badestrand/russian-dictionary. Licenc: Creative Commons Attribution-ShareAlike 4.0
+(https://creativecommons.org/licenses/by-sa/4.0/). Módosítások: a magyar jelentések gépi fordítással vagy kézzel
+készültek, a ragozási táblázatok átalakítva. Az átalakított szótárra ugyanez a licenc vonatkozik.
+
+
+===== Fordítómodellek (Mozilla) =====
+
+A program az első használatkor tölti le a Mozilla (Firefox Translations) fordítómodelljeit, a csomagban nincsenek benne:
+https://github.com/mozilla/translations. Licenc: Mozilla Public License 2.0 (https://www.mozilla.org/MPL/2.0/).
